@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#E63946</color>
+    <color name="colorBackgroundDark">#121212</color>
+    <color name="colorPrimaryRed">#D32F2F</color>
+    <color name="colorAccentYellow">#FFC107</color>
+    <color name="colorTextLight">#FFFFFF</color>
+    <color name="colorTextDisabled">#BDBDBD</color>
+    <color name="seat_normal">#4CAF50</color>   <!-- Xanh lá: ghế thường -->
+    <color name="seat_vip">#E91E63</color>     <!-- Hồng đậm: ghế VIP -->
+    <color name="seat_booked">#9E9E9E</color>  <!-- Xám: ghế đã đặt -->
+    <color name="seat_selected">#2196F3</color> <!-- Xanh dương: ghế người dùng đang chọn -->
+
+
+</resources>

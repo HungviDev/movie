@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/knewaveregular"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="Quản lí phòng HungviCinema"
+            android:textColor="@color/red"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="2"
+            android:orientation="horizontal">
+            <TextView
+                android:id="@+id/textaddseat"
+                android:layout_weight="2"
+                android:gravity="end"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Thiết lập ghế phòng"
+                android:paddingRight="10dp"
+                android:textColor="@color/red"
+                android:textStyle="bold"
+                />
+
+        </LinearLayout>
+
+        <!-- Tên phòng -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:hint="Tên phòng"
+            style="@style/CustomTextInput">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtRoomName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:inputType="textCapWords" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Sức chứa -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Sức chứa (số ghế)"
+            android:layout_marginTop="15dp"
+            style="@style/CustomTextInput">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtCapacity"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:textColor="@color/red"
+                android:inputType="number" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Loại phòng -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Loại phòng (2D/3D/IMAX)"
+            android:layout_marginTop="15dp"
+            style="@style/CustomTextInput">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:textColor="@color/red"
+                android:inputType="textCapWords" />
+        </com.google.android.material.textfield.TextInputLayout>
+<!--        Loại phong-->
+        <!-- Nút thêm phòng -->
+        <Button
+            android:id="@+id/btnAddRoom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thêm phòng"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@android:color/holo_red_dark"/><Button
+            android:id="@+id/btnallroom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Danh sách phòng"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@android:color/holo_red_dark"/>
+    </LinearLayout>
+</ScrollView>

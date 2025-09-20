@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:spacing="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/knewaveregular"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="Điều chỉnh suất chiếu HungViCinema"
+            android:textColor="@color/red"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <!-- Chọn phim -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/menuMovie"
+            style="@style/CustomExposedDropdown"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Chọn phim"
+            android:layout_marginTop="10dp"
+            app:hintTextColor="@color/red">
+
+            <AutoCompleteTextView
+                android:id="@+id/autoCompleteMovie"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:inputType="none"
+                android:background="@android:color/transparent"
+                android:paddingLeft="10dp"
+                android:textColor="@color/red"
+                android:completionThreshold="0" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Chọn phòng -->
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/CustomExposedDropdown"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Chọn phòng"
+            android:layout_marginTop="10dp"
+            app:hintTextColor="@color/red">
+
+            <AutoCompleteTextView
+                android:id="@+id/autoCompleteroom"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:inputType="none"
+                android:background="@android:color/transparent"
+                android:paddingLeft="10dp"
+                android:textColor="@color/red"
+                android:completionThreshold="0" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Ngày chiếu -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:hint="Chọn ngày chiếu"
+            style="@style/CustomTextInput"
+            app:hintTextColor="@color/red">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:focusable="false"
+                android:inputType="none"
+                android:drawableEnd="@drawable/edit"
+                android:drawableTint="@color/red"
+                android:textColor="@color/red" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Giờ chiếu -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Giờ chiếu"
+            android:layout_marginTop="15dp"
+            style="@style/CustomTextInput"
+            app:hintTextColor="@color/red">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:focusable="false"
+                android:drawableEnd="@drawable/edit"
+                android:drawableTint="@color/red"
+                android:inputType="none"
+                android:hint="Chọn giờ"
+                android:textColor="@color/red" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Giờ kết thúc -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Giờ kết thúc"
+            android:layout_marginTop="15dp"
+            style="@style/CustomTextInput"
+            app:hintTextColor="@color/red">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtendTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:focusable="false"
+                android:drawableEnd="@drawable/edit"
+                android:drawableTint="@color/red"
+                android:inputType="none"
+                android:textColor="@color/red" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Giá -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Giá vé (VNĐ)"
+            android:layout_marginTop="15dp"
+            style="@style/CustomTextInput"
+            app:hintTextColor="@color/red">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtprice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableEnd="@drawable/edit"
+                android:drawableTint="@color/red"
+                android:textColor="@color/red"
+                android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Nút thêm -->
+        <Button
+            android:id="@+id/btnAddShowtime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thêm suất chiếu"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@android:color/holo_red_dark"
+           />
+
+        <Button
+            android:id="@+id/btnallshowmtime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Xem tất cả suất chiếu"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@android:color/holo_red_dark"
+             />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "502882308726",
+    "project_id": "authentication-a2a1e",
+    "storage_bucket": "authentication-a2a1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502882308726:android:d0a617d81a82eb705d4557",
+        "android_client_info": {
+          "package_name": "com.example.firebaseconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaRCqMPSX6WMjkfP5Xoa6HEI06bKAJQZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502882308726:android:99903ef1bb51b2405d4557",
+        "android_client_info": {
+          "package_name": "com.example.movies"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaRCqMPSX6WMjkfP5Xoa6HEI06bKAJQZ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

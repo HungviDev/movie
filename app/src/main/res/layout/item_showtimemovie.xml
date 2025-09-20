@@ -1,0 +1,79 @@
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    app:cardBackgroundColor="#1E1E1E">
+
+    <!-- Dùng LinearLayout ngang để chứa thông tin phim và "Xem tất cả" -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp">
+
+        <!-- Phần bên trái: Thông tin phim -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Tên phim -->
+            <TextView
+                android:id="@+id/tvMovieTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tên phim"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/colorPrimaryRed" />
+
+            <!-- Phòng chiếu + Ngày -->
+            <TextView
+                android:id="@+id/tvRoomDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Phòng 1 • 2025-09-10"
+                android:textSize="14sp"
+                android:textColor="@android:color/darker_gray"
+                android:layout_marginTop="4dp"/>
+
+            <!-- Thời gian chiếu -->
+            <TextView
+                android:id="@+id/tvShowtime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="09:00 - 11:00"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_red_dark"
+                android:layout_marginTop="6dp"/>
+
+            <!-- Giá vé -->
+            <TextView
+                android:id="@+id/tvPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Giá: 100,000 VND"
+                android:textSize="15sp"
+                android:textColor="@color/white_focus"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Phần bên phải: Nút Xem tất cả -->
+        <TextView
+            android:id="@+id/tvSeeAll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Xem phòng chiếu"
+            android:textSize="14sp"
+            android:textStyle="italic"
+            android:textColor="@color/colorTextLight"
+            android:padding="8dp"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

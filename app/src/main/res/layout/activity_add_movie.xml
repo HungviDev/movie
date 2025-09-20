@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:id="@+id/view_add_movie"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Chọn ảnh -->
+        <ImageView
+            android:id="@+id/imagePreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/poster"
+            android:scaleType="centerCrop"
+            android:contentDescription="Movie Poster" />
+
+        <Button
+            android:id="@+id/btnChooseImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Chọn ảnh"
+            style="@style/MyButtonStyle"
+            android:layout_marginTop="8dp" />
+
+        <!-- Tiêu đề -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tiêu đề phim"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            style="@style/CustomTextInput"
+           >
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:textColor="@color/red" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Thể loại -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Thể loại"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+
+            style="@style/CustomTextInput">
+
+            <AutoCompleteTextView
+                android:id="@+id/edtGenre"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:paddingLeft="10dp"
+                android:textColor="@color/red"
+                android:inputType="text"
+                android:completionThreshold="1"
+                android:dropDownHeight="wrap_content"
+                android:dropDownVerticalOffset="8dp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Thời lượng -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Thời lượng (phút)"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            style="@style/CustomTextInput">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtDuration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:inputType="number" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Ngày phát hành -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ngày phát hành (yyyy-MM-dd)"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            style="@style/CustomTextInput">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtReleaseDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:drawableEnd="@drawable/edit"
+                android:inputType="none"
+                android:drawableTint="@color/red"
+                />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Ngôn ngữ -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ngôn ngữ"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            style="@style/CustomTextInput"
+            >
+            <AutoCompleteTextView
+                android:id="@+id/autoCompletelanguage"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:paddingLeft="10dp"
+                android:textColor="@color/red"
+                android:inputType="text"
+                android:completionThreshold="1"
+                android:dropDownHeight="wrap_content"
+                android:dropDownVerticalOffset="8dp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Mô tả -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Mô tả"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            style="@style/CustomTextInput">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="3"
+                android:gravity="top|start"
+                android:inputType="textMultiLine"
+                android:textColor="@color/red" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Trailer URL -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Link Trailer (YouTube)"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            style="@style/CustomTextInput">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtTrailer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:inputType="textUri" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Nút Lưu -->
+        <Button
+            android:id="@+id/btnSaveMovie"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Lưu phim"
+            style="@style/MyButtonStyle" />
+    </LinearLayout>
+</ScrollView>

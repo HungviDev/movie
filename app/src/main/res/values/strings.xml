@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Movies</string>
+    <string name="welcome">Welcome to HungViCenima</string>
+    <string name="login">Login</string>
+    <string name="signin">Log In</string>
+    <string name="signup">Sign Up</string>
+    <string name="Foregetpassword">Foreget Password</string>
+    <string name="admin">Admin</string>
+    <string name="user">User</string>
+    <string name="Signupactivity">Log in to HungViCenima</string>
+    <string name="Foregetactivity">Reset password in HungViCenima</string>
+    <string name="SendPassword">Send password to Email</string>
+    <string name="listfimadmin">Danh sách phim HungViCenima</string>
+    <string name="listService">Danh sách dịch vụ của HungViCenima</string>
+    <string name="addmovie">Thêm phim</string>
+    <string name="gener">Thể loại</string>
+</resources>
