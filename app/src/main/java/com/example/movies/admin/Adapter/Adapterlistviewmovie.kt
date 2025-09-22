@@ -52,6 +52,4 @@ class Adapterlistviewmovie(private val listmovie: MutableList<movie>, private va
         subinfo.text = "${movie.genre} • ${movie.releaseDate} • ${movie.duration} phút"
         return view
     }
-
-
 }

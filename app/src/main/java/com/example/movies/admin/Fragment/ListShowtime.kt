@@ -6,11 +6,13 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
+import com.example.movies.Data.Entity.ShowtimeWithMovie
 import com.example.movies.admin.Adapter.AdapterListShowTime
+import com.example.movies.admin.Controler.OnclickShowtimeroom
 import com.example.movies.admin.Viewmodel.ShowtimeViewmodel
 import com.example.movies.databinding.ListShowtimesBinding
 
-class ListShowtime : Fragment() {
+class ListShowtime : Fragment(), OnclickShowtimeroom {
     private lateinit var binding: ListShowtimesBinding
     private lateinit var adapter : AdapterListShowTime
     private lateinit var viewmodel: ShowtimeViewmodel
@@ -30,16 +32,25 @@ class ListShowtime : Fragment() {
         if(title!=null){
             viewmodel.getlistshowtimebyname(title).observe(viewLifecycleOwner){
                 listshowtime ->
-                adapter = AdapterListShowTime(requireContext(), listshowtime)
+                adapter = AdapterListShowTime(requireContext(), listshowtime,this)
                 binding.listshowmtime.adapter = adapter
             }
         }
         else{
             viewmodel.showtimemovie.observe(viewLifecycleOwner){
                 listshowtime ->
-                adapter = AdapterListShowTime(requireContext(), listshowtime)
+                adapter = AdapterListShowTime(requireContext(),listshowtime,this)
                 binding.listshowmtime.adapter = adapter
             }
         }
+    }
+
+    override fun onClickShowtimeroom(showtime: ShowtimeWithMovie) {
+        val fragment = ListRomShowtime()
+        val bundle = Bundle()
+        bundle.putString("nameroom",showtime.name)
+        bundle.putString("title",showtime.title)
+        fragment.arguments = bundle
+        (activity as com.example.movies.admin.Activity.MainApp).replacefragment(fragment,true)
     }
 }

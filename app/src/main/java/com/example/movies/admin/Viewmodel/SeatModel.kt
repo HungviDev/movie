@@ -31,6 +31,8 @@ class SeatModel(application: Application) : AndroidViewModel(application) {
     fun getSeatsByRoomId(roomId: Int): LiveData<List<seat>> {
         return seatDAO.getSeatsByRoomId(roomId)
     }
-
+    fun getlistseatbyname(name: String): LiveData<List<seat>> {
+        return seatDAO.getlistseatbyname(name)
+    }
 
 }

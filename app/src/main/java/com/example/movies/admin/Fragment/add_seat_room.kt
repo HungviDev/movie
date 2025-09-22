@@ -83,13 +83,13 @@ class add_seat_room : Fragment() {
                                         viewmodelseat.insertseat(seatEntity)
                                     }
                                 }
-
                                 // load ghế vừa thêm để hiển thị
                                 viewmodelseat.getlistnameseat().observe(viewLifecycleOwner) { listseat ->
                                     val adapter = AdapterSeat(requireContext(), listseat)
                                     binding.gridSeats.adapter = adapter
                                 }
                                 binding.gridSeats.visibility = View.VISIBLE
+                                binding.detailseat.visibility = View.VISIBLE
                             }
                         }
                     }

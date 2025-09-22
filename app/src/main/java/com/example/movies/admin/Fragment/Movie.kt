@@ -63,7 +63,7 @@ class Movie : Fragment(), OnclickMovie {
         }
     }
 
-    override fun OnclickShowtime(item: movie) {
+    override fun OnclickMovie(item: movie) {
         Toast.makeText(requireContext(), "Clicked: ${item.title}", Toast.LENGTH_SHORT).show()
         val fragment = ListShowtime()
         val bundle = Bundle()
@@ -72,3 +72,4 @@ class Movie : Fragment(), OnclickMovie {
         (activity as MainApp).replacefragment(fragment, true)
     }
 }
+

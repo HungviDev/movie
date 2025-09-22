@@ -23,21 +23,37 @@ class AdapterSeat(
         return p0.toLong()
     }
     override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View {
-        val binding = ItemSeatBinding.inflate(android.view.LayoutInflater.from(context), parent, false)
-        val item = seats[position]
+        val binding: ItemSeatBinding
+        val view: View
 
-        binding.tvSeat.text = item.name
-
-        // Xử lý màu ghế
-        when {
-            item.seatType == SeatType.VIP -> {
-                binding.tvSeat.setBackgroundColor(ContextCompat.getColor(context, R.color.seat_vip))
-            }
-            item.seatType == SeatType.NORMAL -> {
-                binding.tvSeat.setBackgroundColor(ContextCompat.getColor(context, R.color.seat_normal))
-            }
+        if (convertView == null) {
+            binding = ItemSeatBinding.inflate(android.view.LayoutInflater.from(context), parent, false)
+            view = binding.root
+            view.tag = binding
+        } else {
+            binding = convertView.tag as ItemSeatBinding
+            view = convertView
         }
 
-        return binding.root
+        val item = seats[position]
+        binding.tvSeat.text = item.name
+
+        // Mặc định
+        binding.tvSeat.setBackgroundColor(ContextCompat.getColor(context, R.color.seat_normal))
+
+        // Loại ghế
+        when (item.seatType) {
+            SeatType.VIP -> binding.tvSeat.setBackgroundColor(ContextCompat.getColor(context, R.color.seat_vip))
+            SeatType.NORMAL -> binding.tvSeat.setBackgroundColor(ContextCompat.getColor(context, R.color.seat_normal))
+            else -> {} // phòng khi null
+        }
+
+        // Trạng thái ghế
+        when (item.status) {
+            Status.BOOKED -> binding.tvSeat.setBackgroundColor(ContextCompat.getColor(context, R.color.seat_booked))
+            else -> {} // Available thì giữ nguyên
+        }
+        return view
     }
+
 }

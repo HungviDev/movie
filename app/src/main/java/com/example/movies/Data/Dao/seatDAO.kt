@@ -14,4 +14,6 @@ interface seatDAO {
     fun getlistseat() : LiveData<List<seat>>
     @Query("SELECT * FROM seats WHERE roomId = :roomId ")
     fun getSeatsByRoomId(roomId: Int): LiveData<List<seat>>
+    @Query("SELECT * FROM seats WHERE name = :name")
+    fun getlistseatbyname(name: String): LiveData<List<seat>>
 }
